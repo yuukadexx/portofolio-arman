@@ -6,7 +6,7 @@ let cur = 0;
 function show(i) {
     cur = (i + 4) % 4;
     const q = Q[cur];
-    $('#dk').textContent = 'MISSION REPORT 0' + (cur + 1);
+    $('#dk').textContent = 'DETAIL PROYEK 0' + (cur + 1);
     $('#dt').textContent = q[0];
     $('#dd').replaceChildren(...[
         ['Kategori', q[1]],
@@ -66,7 +66,12 @@ addEventListener('scroll', () => {
         if (s.getBoundingClientRect().top < innerHeight * .4) id = s.id
     });
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) id = 'kontak';
-    links.forEach(a => a.classList.toggle('on', a.hash === '#' + id))
+    links.forEach(a => {
+        const active = a.hash === '#' + id;
+        a.classList.toggle('on', active);
+        if (active) a.setAttribute('aria-current', 'location');
+        else a.removeAttribute('aria-current')
+    })
 }, {
     passive: true
 });

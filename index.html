@@ -6,7 +6,7 @@
 
     <meta
       name="description"
-      content="Portofolio Arman Hardiansyah, mahasiswa Sistem Informasi."
+      content="Portofolio Arman Hardiansyah, mahasiswa Sistem Informasi dan pengembang web serta game."
     />
     <title>Arman Hardiansyah</title>
     <link rel="icon" type="image/svg+xml" href="assets/icons/logo/logo-ah.svg" />
@@ -26,10 +26,12 @@
         <a class="brand" href="#lobby">
             <img src="assets/icons/logo/logo-ah.svg" alt="" width="28" height="28" />ARMAN.H
         </a>
-        <nav aria-label="Menu utama">
-          <a href="#lobby" class="on">Lobby</a><a href="#profil">Profil</a
-          ><a href="#skill">Skill</a><a href="#quest">Proyek</a
-          ><a href="#kontak">Kontak</a>
+        <nav aria-label="Navigasi utama">
+          <a href="#lobby" class="on" aria-current="location">Beranda</a>
+          <a href="#profil">Profil</a>
+          <a href="#skill">Keahlian</a>
+          <a href="#quest">Proyek</a>
+          <a href="#kontak">Kontak</a>
         </nav>
       </div>
     </header>
@@ -65,53 +67,61 @@
         </svg>
         <div class="wrap">
           <div class="intro">
-            <span class="tag">PLAYER ONE</span>
+            <span class="tag">PENGEMBANG FRONT-END</span>
             <h1>ARMAN<br />HARDIANSYAH</h1>
             <p>
-              Mahasiswa Sistem Informasi di Institut Pendidikan Indonesia. Saya
-              mengerjakan proyek website dan game, serta terbuka untuk
-              berdiskusi dan berkolaborasi.
+              Mahasiswa Sistem Informasi yang berfokus pada Front-end
+              development, terutama membangun antarmuka website yang responsif
+              dan mudah digunakan.
             </p>
             <div class="actions">
               <a class="btn main" href="#quest">▶ LIHAT PROYEK</a
               ><a class="btn" href="#kontak">AJAK KOLABORASI</a>
             </div>
           </div>
-          <aside class="cut status" aria-label="Status player">
-            <div class="kicker">STATUS PLAYER</div>
+          <aside class="cut status" aria-label="Ringkasan portofolio">
+            <div class="kicker">RINGKASAN PORTOFOLIO</div>
             <a href="#quest"
               ><b>4</b><span>Proyek<small>3 website · 1 game</small></span></a
             >
             <a href="#skill"
               ><b>34</b
               ><span
-                >Skill dipelajari<small
+                >Keahlian dipelajari<small
                   >Pemrograman, tools, dan desain</small
                 ></span
               ></a
             >
             <a href="#skill"
               ><b>9</b
-              ><span>Cabang skill<small>Frontend sampai Desain</small></span></a
+              ><span>Bidang keahlian<small>Frontend sampai Desain</small></span></a
             >
           </aside>
         </div>
       </div>
 
       <section class="block wrap" id="profil">
-        <div class="kicker">PLAYER PROFILE</div>
-        <h2>Tentang Arman</h2>
+        <div class="kicker">PROFIL</div>
+        <h2>Tentang Saya</h2>
         <p>
-          Karya saya mencakup website manajemen tugas, e-commerce, dan edukasi
-          kriptografi, serta pengembangan game di Roblox.
+          Saya tertarik pada desain grafis dan motion graphics, cukup sering
+          menggunakan Figma, serta membuat ilustrasi vektor dengan Adobe
+          Illustrator. Beberapa karya kecil saya telah dipasarkan melalui
+          Adobe Stock.
+        </p>
+        <p>
+          Saya senang mengeksplorasi teknologi baru dan mencari cara efisien
+          untuk menyelesaikan masalah. Di luar web, saya belajar 3D dengan
+          Blender dan membuat game di Roblox; sejauh ini eksplorasi game saya
+          berfokus pada platform tersebut.
         </p>
         <div>
           <div class="cut">
             <dl>
               <dt>Nama</dt>
               <dd>Arman Hardiansyah</dd>
-              <dt>Gender</dt>
-              <dd>Laki-laki</dd>
+              <dt>Fokus</dt>
+              <dd>Front-end development</dd>
               <dt>Prodi</dt>
               <dd>Sistem Informasi</dd>
               <dt>Kampus</dt>
@@ -122,43 +132,24 @@
       </section>
 
       <section class="block wrap" id="skill">
-        <div class="kicker">SKILL TREE</div>
+        <div class="kicker">PETA KEAHLIAN</div>
         <h2>Keahlian &amp; Teknologi</h2>
         <p>
-          Teknologi yang sudah saya pelajari, beserta arah pengembangan
-          kemampuan saya berikutnya.
+          Peta ini mencatat teknologi yang pernah saya coba dan bidang yang
+          ingin saya pelajari lebih lanjut.
         </p>
         <div
           class="filters"
           id="branches"
           role="group"
-          aria-label="Lompat ke cabang skill"
+          aria-label="Pilih bidang keahlian"
         ></div>
-        <details class="scale">
-          <summary>Arti tingkatan level</summary>
-          <dl>
-            <dt>Lv. 1</dt>
-            <dd>Memahami dasar dan masih memerlukan panduan.</dd>
-            <dt>Lv. 2</dt>
-            <dd>Mampu membuat fitur atau proyek kecil secara mandiri.</dd>
-            <dt>Lv. 3</dt>
-            <dd>
-              Mampu merancang proyek kompleks dan menyelesaikan masalah yang
-              sulit.
-            </dd>
-            <dt>Lv. 4</dt>
-            <dd>
-              Menguasai secara mendalam, teruji di banyak proyek, dan mampu
-              membimbing orang lain.
-            </dd>
-          </dl>
-        </details>
         <p class="count" id="count" aria-live="polite"></p>
-        <div class="map" id="tree" role="group" aria-label="Peta skill"></div>
+        <div class="map" id="tree" role="group" aria-label="Peta keahlian"></div>
       </section>
 
       <section class="block wrap" id="quest">
-        <div class="kicker">QUEST LOG</div>
+        <div class="kicker">KATALOG PROYEK</div>
         <h2>Proyek Pilihan</h2>
         <p>Pilihan proyek website dan game yang saya kerjakan.</p>
         <div class="filters" role="group" aria-label="Saring proyek">
@@ -195,7 +186,7 @@
               />
             </svg>
             <div>
-              <small>QUEST 01 · WEBSITE</small>
+              <small>PROYEK 01 · WEBSITE</small>
               <h3>Manajemen Tugas Vendor</h3>
               <p>
                 Website untuk mengelola tugas vendor di lingkungan perusahaan.
@@ -221,7 +212,7 @@
               />
             </svg>
             <div>
-              <small>QUEST 02 · WEBSITE · SKRIPSI</small>
+              <small>PROYEK 02 · WEBSITE · SKRIPSI</small>
               <h3>E-Commerce NuraPart</h3>
               <p>
                 NuraPart, website e-commerce yang menjadi program untuk skripsi
@@ -249,7 +240,7 @@
               <path stroke="#0E1030" stroke-width="9" d="M200 120v26" />
             </svg>
             <div>
-              <small>QUEST 03 · WEBSITE · EDUKASI</small>
+              <small>PROYEK 03 · WEBSITE · EDUKASI</small>
               <h3>Edukasi Kriptografi</h3>
               <p>
                 Website edukasi yang membahas kriptografi, termasuk berbagai
@@ -269,7 +260,7 @@
               <path fill="#FF5FA2" d="M232 112h50v14h-50zM300 142h64v14h-64z" />
             </svg>
             <div>
-              <small style="color: var(--cyan)">QUEST 04 · GAME ROBLOX</small>
+              <small style="color: var(--cyan)">PROYEK 04 · GAME ROBLOX</small>
               <h3>Mount Aren</h3>
               <p>Game bergenre obstacle yang dibuat untuk platform Roblox.</p>
               <button data-open="4" style="color: #fff; background: #5a3fd6">
@@ -281,7 +272,7 @@
       </section>
 
       <section class="block wrap lab">
-        <div class="kicker">MINI GAME</div>
+        <div class="kicker">DEMO INTERAKTIF</div>
         <h2>Cipher Lab</h2>
         <p>
           Demo interaktif Caesar cipher yang terinspirasi dari proyek edukasi
@@ -304,7 +295,7 @@
       </section>
 
       <section class="block wrap">
-        <div class="kicker">WORLD MAP</div>
+        <div class="kicker">RUTE PROYEK</div>
         <h2>Rute Karya</h2>
         <p>Ringkasan empat proyek dalam satu peta karya.</p>
         <ol class="route">
@@ -321,7 +312,7 @@
                 <path d="M5 4h14v16H5zM8 9l2 2 4-4M8 16h8" /></svg
             ></i>
             <div class="area">
-              <small>WILAYAH 01 · WEBSITE</small><b>Task District</b
+              <small>PROYEK 01 · WEBSITE</small><b>Task District</b
               ><span>Manajemen tugas vendor</span
               ><button
                 type="button"
@@ -345,7 +336,7 @@
                 <path d="M3 4h3l2 11h10l2-8H7M9 20h.01M17 20h.01" /></svg
             ></i>
             <div class="area">
-              <small>WILAYAH 02 · WEBSITE · SKRIPSI</small><b>Market Zone</b
+              <small>PROYEK 02 · WEBSITE · SKRIPSI</small><b>Market Zone</b
               ><span>NuraPart</span
               ><button
                 type="button"
@@ -369,7 +360,7 @@
                 <path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2" /></svg
             ></i>
             <div class="area">
-              <small>WILAYAH 03 · WEBSITE · EDUKASI</small><b>Cipher Tower</b
+              <small>PROYEK 03 · WEBSITE · EDUKASI</small><b>Cipher Tower</b
               ><span>Edukasi kriptografi</span
               ><button
                 type="button"
@@ -393,7 +384,7 @@
                 <path d="M3 20l7-13 4 7 2-3 5 9zM10 7V3h5l-2 2 2 2h-5" /></svg
             ></i>
             <div class="area">
-              <small>WILAYAH 04 · GAME</small><b>Mount Aren</b
+              <small>PROYEK 04 · GAME</small><b>Mount Aren</b
               ><span>Obstacle Roblox</span
               ><button
                 type="button"
@@ -409,7 +400,7 @@
 
       <section class="block wrap" id="kontak">
         <div class="cut join">
-          <div class="kicker">JOIN PARTY</div>
+          <div class="kicker">KONTAK</div>
           <h2>Mari Berkolaborasi</h2>
           <p>
             Saya terbuka untuk diskusi dan kolaborasi proyek website, desain
@@ -477,7 +468,7 @@
               >
             </li>
           </ul>
-          <a class="btn back" href="#lobby">↑ Kembali ke Lobby</a>
+          <a class="btn back" href="#lobby">↑ Kembali ke Beranda</a>
         </div>
       </section>
     </main>
@@ -486,11 +477,6 @@
       <div class="info" id="info">
         <div class="kicker" id="ns"></div>
         <h3 id="nn"></h3>
-        <p
-          id="lvt"
-          style="font-weight: 700; color: var(--gold); margin: 0 0 6px"
-        ></p>
-        <div id="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         <p id="nd"></p>
         <p id="np"></p>
       </div>
@@ -512,7 +498,6 @@
     </dialog>
     <script src="assets/data/projects.js"></script>
     <script src="assets/js/main.js"></script>
-    <script src="assets/data/levels.js"></script>
     <script src="assets/data/skills.js"></script>
     <script src="assets/data/icons.js"></script>
     <script src="assets/js/skill-info.js"></script>

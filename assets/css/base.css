@@ -391,28 +391,6 @@ dialog h3 {
   font-size: 34px;
   margin: 6px 0 18px;
 }
-.scale {
-  margin-bottom: 18px;
-}
-.scale summary {
-  cursor: pointer;
-  color: var(--cyan);
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-#meter {
-  display: flex;
-  gap: 6px;
-}
-#meter i {
-  height: 9px;
-  flex: 1;
-  background: var(--bg);
-  transform: skewX(-14deg);
-}
-#meter i.on {
-  background: var(--gold);
-}
 .count {
   font-weight: 700;
   color: var(--gold) !important;
@@ -455,6 +433,12 @@ dialog h3 {
   color: var(--mute);
 }
 @media (max-width: 760px) {
+  html {
+    scroll-padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
   .lobby .wrap {
     min-height: 0;
   }

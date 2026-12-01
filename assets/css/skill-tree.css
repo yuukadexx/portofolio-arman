@@ -20,9 +20,6 @@
 .info p {
   margin: 6px 0 0;
 }
-.info #meter {
-  margin-top: 8px;
-}
 #sk {
   width: min(380px, calc(100% - 32px));
   overflow: auto;
@@ -215,13 +212,6 @@
 .node[aria-pressed="true"] .hex,
 .node:hover .hex {
   background: var(--gold);
-}
-.lv {
-  font: 700 11px "Nunito Sans", sans-serif;
-  background: var(--gold);
-  color: var(--bg);
-  padding: 0 7px;
-  line-height: 1.5;
 }
 .hub {
   background: rgba(25, 26, 74, 0.96);

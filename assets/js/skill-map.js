@@ -87,8 +87,8 @@ names.forEach(name => {
     };
     edges.push([core, H, open > 0]);
     L.forEach((n, i) => {
-        const b = make('button', 'node ' + (n[5] ? 'learn' : 'lock'), `<span class="hex"><b><img src="${ICON[n[0]]}" alt="" draggable="false"></b></span>${n[5]?'':`<span class="badge">${LOCK}</span>`}<em>${n[0]}</em>${n[5]?`<span class="lv">Lv. ${LEVEL[n[0]]||'—'}</span>`:''}`);
-        b.setAttribute('aria-label', n[0] + (n[5] ? ', sudah dipelajari, level ' + LV[LEVEL[n[0]] || 0] : ', terkunci'));
+        const b = make('button', 'node ' + (n[5] ? 'learn' : 'lock'), `<span class="hex"><b><img src="${ICON[n[0]]}" alt="" draggable="false"></b></span>${n[5]?'':`<span class="badge">${LOCK}</span>`}<em>${n[0]}</em>`);
+        b.setAttribute('aria-label', n[0] + (n[5] ? ', sudah dipelajari' : ', terkunci'));
         b.setAttribute('aria-pressed', false);
         const it = {
             el: b,
@@ -204,7 +204,7 @@ const prof = document.createElement('div');
 prof.id = 'prof';
 prof.setAttribute('role', 'tooltip');
 prof.hidden = true;
-prof.innerHTML = `<div class="kicker">PLAYER PROFILE</div><b>Arman Hardiansyah</b><p>Mahasiswa Sistem Informasi<br>Institut Pendidikan Indonesia</p><p class="stat">${Object.values(TREE).flat().filter(n=>n[5]).length} skill terbuka · 4 quest</p>`;
+prof.innerHTML = `<div class="kicker">PROFIL ARMAN</div><b>Arman Hardiansyah</b><p>Mahasiswa Sistem Informasi<br>Institut Pendidikan Indonesia</p><p class="stat">${Object.values(TREE).flat().filter(n=>n[5]).length} keahlian dipelajari · 4 proyek</p>`;
 document.body.append(prof);
 // hanya mouse: sentuhan dan keyboard tidak memunculkan profil
 coreEl.onpointerenter = e => {

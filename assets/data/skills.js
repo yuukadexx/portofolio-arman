@@ -1,5 +1,4 @@
 // Tiap skill: [nama, singkatan, 0, 0, [urutan induk di cabang yang sama], terbuka 1/0, deskripsi]
-// Level skill yang terbuka diatur di levels.js
 const TREE={
  "Frontend": [
   ["HTML", "H", 50, 0, [], 1, "Struktur dasar halaman web."],

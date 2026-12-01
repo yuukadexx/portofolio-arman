@@ -50,9 +50,6 @@
   nav {
     padding-block: 4px calc(4px + env(safe-area-inset-bottom, 0px));
   }
-  footer {
-    padding-bottom: 76px;
-  }
 }
 @media (min-width: 1800px) {
   body {
@@ -78,7 +75,6 @@
   nav a,
   .chip,
   .quest button,
-  .scale summary,
   #close,
   #prev,
   #next {

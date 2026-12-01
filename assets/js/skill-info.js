@@ -1,13 +1,6 @@
 // Tooltip (mouse) dan popup (sentuh) untuk detail skill
 function pick(list, i) {
     const n = list[i];
-    const v = LEVEL[n[0]] || 0;
-    $('#meter')
-        .hidden = !n[5];
-    all('#meter i')
-        .forEach((e, k) => e.classList.toggle('on', k < v));
-    $('#lvt')
-        .textContent = n[5] ? 'Level: ' + LV[v] + (v ? ' dari 4' : '') : '';
     $('#ns')
         .textContent = n[5] ? '✓ SUDAH DIPELAJARI' : 'TERKUNCI · BELUM DIPELAJARI';
     $('#nn')
