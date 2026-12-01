@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <meta
+      name="description"
+      content="Portofolio Arman Hardiansyah, mahasiswa Sistem Informasi."
+    />
+    <title>Arman Hardiansyah</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/logo/logo-ah.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/skill-tree.css" />
+    <link rel="stylesheet" href="assets/css/route.css" />
+    <link rel="stylesheet" href="assets/css/contact.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#lobby">
+            <img src="assets/icons/logo/logo-ah.svg" alt="" width="28" height="28" />ARMAN.H
+        </a>
+        <nav aria-label="Menu utama">
+          <a href="#lobby" class="on">Lobby</a><a href="#profil">Profil</a
+          ><a href="#skill">Skill</a><a href="#quest">Proyek</a
+          ><a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="lobby" id="lobby">
+        <svg
+          class="city"
+          aria-hidden="true"
+          viewBox="0 0 1440 800"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle cx="1050" cy="330" r="270" fill="#FF5FA2" />
+          <path
+            stroke="#0E1030"
+            stroke-width="12"
+            d="M760 390h580M760 436h580M760 478h580M760 516h580M760 550h580"
+          />
+          <path
+            fill="#1E1F4F"
+            d="M0 800V470h90v70h50V370h70v190h60V460h110v150h80V510h60v130h210V550h70v-90h60v180h340V490h50V340h80v200h50V430h60v370z"
+          />
+          <path
+            fill="#171944"
+            d="M0 800V640h200v-60h110v110h170v-50h260v90h230V620h110v90h170v-80h190v170z"
+          />
+          <path
+            stroke="#33E1ED"
+            stroke-width="6"
+            stroke-dasharray="8 18"
+            opacity=".55"
+            d="M30 500v150M165 405v150M1285 375v160"
+          />
+        </svg>
+        <div class="wrap">
+          <div class="intro">
+            <span class="tag">PLAYER ONE</span>
+            <h1>ARMAN<br />HARDIANSYAH</h1>
+            <p>
+              Mahasiswa Sistem Informasi di Institut Pendidikan Indonesia. Saya
+              mengerjakan proyek website dan game, serta terbuka untuk
+              berdiskusi dan berkolaborasi.
+            </p>
+            <div class="actions">
+              <a class="btn main" href="#quest">▶ LIHAT PROYEK</a
+              ><a class="btn" href="#kontak">AJAK KOLABORASI</a>
+            </div>
+          </div>
+          <aside class="cut status" aria-label="Status player">
+            <div class="kicker">STATUS PLAYER</div>
+            <a href="#quest"
+              ><b>4</b><span>Proyek<small>3 website · 1 game</small></span></a
+            >
+            <a href="#skill"
+              ><b>34</b
+              ><span
+                >Skill dipelajari<small
+                  >Pemrograman, tools, dan desain</small
+                ></span
+              ></a
+            >
+            <a href="#skill"
+              ><b>9</b
+              ><span>Cabang skill<small>Frontend sampai Desain</small></span></a
+            >
+          </aside>
+        </div>
+      </div>
+
+      <section class="block wrap" id="profil">
+        <div class="kicker">PLAYER PROFILE</div>
+        <h2>Tentang Arman</h2>
+        <p>
+          Karya saya mencakup website manajemen tugas, e-commerce, dan edukasi
+          kriptografi, serta pengembangan game di Roblox.
+        </p>
+        <div>
+          <div class="cut">
+            <dl>
+              <dt>Nama</dt>
+              <dd>Arman Hardiansyah</dd>
+              <dt>Gender</dt>
+              <dd>Laki-laki</dd>
+              <dt>Prodi</dt>
+              <dd>Sistem Informasi</dd>
+              <dt>Kampus</dt>
+              <dd>Institut Pendidikan Indonesia</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="block wrap" id="skill">
+        <div class="kicker">SKILL TREE</div>
+        <h2>Keahlian &amp; Teknologi</h2>
+        <p>
+          Teknologi yang sudah saya pelajari, beserta arah pengembangan
+          kemampuan saya berikutnya.
+        </p>
+        <div
+          class="filters"
+          id="branches"
+          role="group"
+          aria-label="Lompat ke cabang skill"
+        ></div>
+        <details class="scale">
+          <summary>Arti tingkatan level</summary>
+          <dl>
+            <dt>Lv. 1</dt>
+            <dd>Memahami dasar dan masih memerlukan panduan.</dd>
+            <dt>Lv. 2</dt>
+            <dd>Mampu membuat fitur atau proyek kecil secara mandiri.</dd>
+            <dt>Lv. 3</dt>
+            <dd>
+              Mampu merancang proyek kompleks dan menyelesaikan masalah yang
+              sulit.
+            </dd>
+            <dt>Lv. 4</dt>
+            <dd>
+              Menguasai secara mendalam, teruji di banyak proyek, dan mampu
+              membimbing orang lain.
+            </dd>
+          </dl>
+        </details>
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="map" id="tree" role="group" aria-label="Peta skill"></div>
+      </section>
+
+      <section class="block wrap" id="quest">
+        <div class="kicker">QUEST LOG</div>
+        <h2>Proyek Pilihan</h2>
+        <p>Pilihan proyek website dan game yang saya kerjakan.</p>
+        <div class="filters" role="group" aria-label="Saring proyek">
+          <button class="chip" data-f="all" aria-pressed="true">
+            Semua (4)</button
+          ><button class="chip" data-f="web" aria-pressed="false">
+            Website (3)</button
+          ><button class="chip" data-f="game" aria-pressed="false">
+            Game (1)
+          </button>
+        </div>
+        <div class="two" id="cards">
+          <article class="quest" data-type="web">
+            <svg viewBox="0 0 400 190" aria-hidden="true">
+              <g fill="#1E1F4F">
+                <path
+                  d="M30 24h104v142H30zM148 24h104v142H148zM266 24h104v142H266z"
+                />
+              </g>
+              <path
+                stroke="#33E1ED"
+                stroke-width="7"
+                d="M44 42h50M162 42h50M280 42h50"
+              />
+              <g fill="#7B5CFF">
+                <path d="M42 60h80v34H42zM42 104h80v34H42zM160 60h80v34h-80z" />
+              </g>
+              <path fill="#33E1ED" d="M278 60h80v34h-80zM278 104h80v34h-80z" />
+              <path
+                fill="none"
+                stroke="#0E1030"
+                stroke-width="5"
+                d="M303 77l9 8 18-17M303 121l9 8 18-17"
+              />
+            </svg>
+            <div>
+              <small>QUEST 01 · WEBSITE</small>
+              <h3>Manajemen Tugas Vendor</h3>
+              <p>
+                Website untuk mengelola tugas vendor di lingkungan perusahaan.
+              </p>
+              <button data-open="1">Lihat detail</button>
+            </div>
+          </article>
+          <article class="quest" data-type="web" style="--c: var(--pink)">
+            <svg viewBox="0 0 400 190" aria-hidden="true">
+              <circle cx="200" cy="95" r="76" fill="#7B5CFF" opacity=".35" />
+              <path
+                fill="none"
+                stroke="#FF5FA2"
+                stroke-width="10"
+                stroke-linejoin="round"
+                d="M120 52h28l22 70h90l22-50H158"
+              />
+              <circle cx="180" cy="148" r="11" fill="#F4F5FF" />
+              <circle cx="250" cy="148" r="11" fill="#F4F5FF" />
+              <path
+                fill="#FFD166"
+                d="M292 24l9 21 21 9-21 9-9 21-9-21-21-9 21-9z"
+              />
+            </svg>
+            <div>
+              <small>QUEST 02 · WEBSITE · SKRIPSI</small>
+              <h3>E-Commerce NuraPart</h3>
+              <p>
+                NuraPart, website e-commerce yang menjadi program untuk skripsi
+                saya.
+              </p>
+              <button data-open="2">Lihat detail</button>
+            </div>
+          </article>
+          <article class="quest" data-type="web" style="--c: var(--gold)">
+            <svg viewBox="0 0 400 190" aria-hidden="true">
+              <g fill="#7B5CFF" font-family="monospace" font-size="18">
+                <text x="24" y="44">01001101</text>
+                <text x="280" y="70">KHOOR</text>
+                <text x="40" y="150">A→D</text>
+                <text x="278" y="156">10110</text>
+              </g>
+              <path
+                fill="none"
+                stroke="#F4F5FF"
+                stroke-width="14"
+                d="M170 88V66a30 30 0 0 1 60 0v22"
+              />
+              <path fill="#FFD166" d="M146 84h108v82H146z" />
+              <circle cx="200" cy="116" r="12" fill="#0E1030" />
+              <path stroke="#0E1030" stroke-width="9" d="M200 120v26" />
+            </svg>
+            <div>
+              <small>QUEST 03 · WEBSITE · EDUKASI</small>
+              <h3>Edukasi Kriptografi</h3>
+              <p>
+                Website edukasi yang membahas kriptografi, termasuk berbagai
+                metode enkripsi.
+              </p>
+              <button data-open="3">Lihat detail</button>
+            </div>
+          </article>
+          <article class="quest" data-type="game" style="--c: var(--violet)">
+            <svg viewBox="0 0 400 190" aria-hidden="true">
+              <circle cx="305" cy="54" r="28" fill="#FFD166" />
+              <path fill="#35328A" d="M60 190L200 34l140 156z" />
+              <path fill="#F4F5FF" d="M200 34l-33 37 20-6 13 14 15-13 18 6z" />
+              <g fill="#33E1ED">
+                <path d="M24 152h62v14H24zM104 128h46v14h-46z" />
+              </g>
+              <path fill="#FF5FA2" d="M232 112h50v14h-50zM300 142h64v14h-64z" />
+            </svg>
+            <div>
+              <small style="color: var(--cyan)">QUEST 04 · GAME ROBLOX</small>
+              <h3>Mount Aren</h3>
+              <p>Game bergenre obstacle yang dibuat untuk platform Roblox.</p>
+              <button data-open="4" style="color: #fff; background: #5a3fd6">
+                Lihat detail
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block wrap lab">
+        <div class="kicker">MINI GAME</div>
+        <h2>Cipher Lab</h2>
+        <p>
+          Demo interaktif Caesar cipher yang terinspirasi dari proyek edukasi
+          kriptografi. Ditujukan untuk pembelajaran, bukan untuk mengamankan
+          data rahasia.
+        </p>
+        <div class="cut two">
+          <div>
+            <label for="msg">Pesan asli</label
+            ><input id="msg" maxlength="60" value="HALO ARMAN" /><label
+              for="shift"
+              >Geser <span id="sv">3</span> huruf</label
+            ><input id="shift" type="range" min="1" max="25" value="3" />
+          </div>
+          <div>
+            <b>Hasil enkripsi</b
+            ><output id="out" for="msg shift">KDOR DUPDQ</output>
+          </div>
+        </div>
+      </section>
+
+      <section class="block wrap">
+        <div class="kicker">WORLD MAP</div>
+        <h2>Rute Karya</h2>
+        <p>Ringkasan empat proyek dalam satu peta karya.</p>
+        <ol class="route">
+          <li>
+            <i class="stop" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 4h14v16H5zM8 9l2 2 4-4M8 16h8" /></svg
+            ></i>
+            <div class="area">
+              <small>WILAYAH 01 · WEBSITE</small><b>Task District</b
+              ><span>Manajemen tugas vendor</span
+              ><button
+                type="button"
+                data-mission="1"
+                aria-label="Lihat detail Task District"
+              >
+                Lihat detail →
+              </button>
+            </div>
+          </li>
+          <li>
+            <i class="stop" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 4h3l2 11h10l2-8H7M9 20h.01M17 20h.01" /></svg
+            ></i>
+            <div class="area">
+              <small>WILAYAH 02 · WEBSITE · SKRIPSI</small><b>Market Zone</b
+              ><span>NuraPart</span
+              ><button
+                type="button"
+                data-mission="2"
+                aria-label="Lihat detail Market Zone"
+              >
+                Lihat detail →
+              </button>
+            </div>
+          </li>
+          <li>
+            <i class="stop" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2" /></svg
+            ></i>
+            <div class="area">
+              <small>WILAYAH 03 · WEBSITE · EDUKASI</small><b>Cipher Tower</b
+              ><span>Edukasi kriptografi</span
+              ><button
+                type="button"
+                data-mission="3"
+                aria-label="Lihat detail Cipher Tower"
+              >
+                Lihat detail →
+              </button>
+            </div>
+          </li>
+          <li>
+            <i class="stop" aria-hidden="true"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 20l7-13 4 7 2-3 5 9zM10 7V3h5l-2 2 2 2h-5" /></svg
+            ></i>
+            <div class="area">
+              <small>WILAYAH 04 · GAME</small><b>Mount Aren</b
+              ><span>Obstacle Roblox</span
+              ><button
+                type="button"
+                data-mission="4"
+                aria-label="Lihat detail Mount Aren"
+              >
+                Lihat detail →
+              </button>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block wrap" id="kontak">
+        <div class="cut join">
+          <div class="kicker">JOIN PARTY</div>
+          <h2>Mari Berkolaborasi</h2>
+          <p>
+            Saya terbuka untuk diskusi dan kolaborasi proyek website, desain
+            antarmuka, maupun game.
+          </p>
+          <ul class="contacts">
+            <li>
+              <span class="lbl">Email</span
+              ><span class="val">armanhardiansyah19@gmail.com</span
+              ><span class="act"
+                ><button
+                  type="button"
+                  class="copy"
+                  data-copy="armanhardiansyah19@gmail.com"
+                  aria-label="Salin Email"
+                >
+                  Salin</button
+                ><a
+                  class="btn"
+                  href="mailto:armanhardiansyah19@gmail.com"
+                  target="_blank"
+                  rel="noopener"
+                  >Kirim email</a
+                ></span
+              >
+            </li>
+            <li>
+              <span class="lbl">WhatsApp</span
+              ><span class="val">+62 896-8120-4700</span
+              ><span class="act"
+                ><button
+                  type="button"
+                  class="copy"
+                  data-copy="+6289681204700"
+                  aria-label="Salin WhatsApp"
+                >
+                  Salin</button
+                ><a
+                  class="btn"
+                  href="https://wa.me/6289681204700"
+                  target="_blank"
+                  rel="noopener"
+                  >Chat WA</a
+                ></span
+              >
+            </li>
+            <li>
+              <span class="lbl">GitHub</span
+              ><span class="val">yuukadexx (DEXX)</span
+              ><span class="act"
+                ><button
+                  type="button"
+                  class="copy"
+                  data-copy="https://github.com/yuukadexx"
+                  aria-label="Salin GitHub"
+                >
+                  Salin</button
+                ><a
+                  class="btn"
+                  href="https://github.com/yuukadexx"
+                  target="_blank"
+                  rel="noopener"
+                  >Buka profil</a
+                ></span
+              >
+            </li>
+          </ul>
+          <a class="btn back" href="#lobby">↑ Kembali ke Lobby</a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">© 2026 Arman Hardiansyah</footer>
+    <div id="tip" role="tooltip" hidden>
+      <div class="info" id="info">
+        <div class="kicker" id="ns"></div>
+        <h3 id="nn"></h3>
+        <p
+          id="lvt"
+          style="font-weight: 700; color: var(--gold); margin: 0 0 6px"
+        ></p>
+        <div id="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p id="nd"></p>
+        <p id="np"></p>
+      </div>
+    </div>
+    <dialog id="sk" aria-labelledby="nn">
+      <button class="btn" id="skclose" aria-label="Tutup popup skill">
+        ✕ Tutup
+      </button>
+    </dialog>
+    <dialog id="dlg" aria-labelledby="dt">
+      <div class="kicker" id="dk"></div>
+      <h3 id="dt"></h3>
+      <dl id="dd"></dl>
+      <div class="actions">
+        <button class="btn" id="prev">← Sebelumnya</button
+        ><button class="btn" id="next">Berikutnya →</button
+        ><button class="btn main" id="close">Tutup</button>
+      </div>
+    </dialog>
+    <script src="assets/data/projects.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/data/levels.js"></script>
+    <script src="assets/data/skills.js"></script>
+    <script src="assets/data/icons.js"></script>
+    <script src="assets/js/skill-info.js"></script>
+    <script src="assets/js/skill-map.js"></script>
+    <script src="assets/js/skill-camera.js"></script>
+  </body>
+</html>

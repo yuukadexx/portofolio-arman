@@ -1,0 +1,74 @@
+/* join party: daftar tiga baris dengan kolom sejajar */
+.join {
+  padding: 32px;
+}
+.join p {
+  color: var(--mute);
+  margin: 8px 0 0;
+  max-width: 62ch;
+}
+.contacts {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  border-bottom: 1px solid var(--violet);
+}
+.contacts li {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--violet);
+}
+.contacts .lbl {
+  color: var(--gold);
+  font-weight: 700;
+}
+.contacts .val {
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.contacts .act {
+  display: grid;
+  grid-template-columns: 88px 150px;
+  gap: 10px;
+}
+.contacts .btn,
+.copy {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  font: 700 17px var(--head);
+  padding: 4px 10px;
+}
+.copy {
+  background: none;
+  color: var(--ink);
+  border: 2px solid var(--violet);
+  cursor: pointer;
+}
+.copy:hover {
+  background: var(--bg);
+}
+.back {
+  margin-top: 24px;
+  font-size: 17px;
+  padding: 9px 20px;
+}
+@media (max-width: 700px) {
+  .join {
+    padding: 24px 18px 34px;
+  }
+  .contacts li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contacts .act {
+    grid-template-columns: 88px minmax(0, 1fr);
+    margin-top: 6px;
+  }
+  .back {
+    display: block;
+    text-align: center;
+  }
+}
