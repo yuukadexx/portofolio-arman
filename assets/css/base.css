@@ -278,6 +278,15 @@ dd {
   flex-direction: column;
   transition: transform 0.2s, border-color 0.2s;
 }
+.quest.accent-pink {
+  --c: var(--pink);
+}
+.quest.accent-gold {
+  --c: var(--gold);
+}
+.quest.accent-violet {
+  --c: var(--violet);
+}
 .quest:hover {
   transform: translateY(-6px);
   border-color: var(--c);
@@ -316,6 +325,13 @@ dd {
   border: 0;
   padding: 9px 22px;
   cursor: pointer;
+}
+.quest .game-cta {
+  color: #fff;
+  background: #5a3fd6;
+}
+.quest[data-type="game"] small {
+  color: var(--cyan);
 }
 .lab label {
   display: block;

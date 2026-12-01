@@ -8,6 +8,10 @@
       name="description"
       content="Portofolio Arman Hardiansyah, mahasiswa Sistem Informasi dan pengembang web serta game."
     />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; form-action 'self'; upgrade-insecure-requests"
+    />
     <title>Arman Hardiansyah</title>
     <link rel="icon" type="image/svg+xml" href="assets/icons/logo/logo-ah.svg" />
     <link
@@ -194,7 +198,7 @@
               <button data-open="1">Lihat detail</button>
             </div>
           </article>
-          <article class="quest" data-type="web" style="--c: var(--pink)">
+          <article class="quest accent-pink" data-type="web">
             <svg viewBox="0 0 400 190" aria-hidden="true">
               <circle cx="200" cy="95" r="76" fill="#7B5CFF" opacity=".35" />
               <path
@@ -221,7 +225,7 @@
               <button data-open="2">Lihat detail</button>
             </div>
           </article>
-          <article class="quest" data-type="web" style="--c: var(--gold)">
+          <article class="quest accent-gold" data-type="web">
             <svg viewBox="0 0 400 190" aria-hidden="true">
               <g fill="#7B5CFF" font-family="monospace" font-size="18">
                 <text x="24" y="44">01001101</text>
@@ -249,7 +253,7 @@
               <button data-open="3">Lihat detail</button>
             </div>
           </article>
-          <article class="quest" data-type="game" style="--c: var(--violet)">
+          <article class="quest accent-violet" data-type="game">
             <svg viewBox="0 0 400 190" aria-hidden="true">
               <circle cx="305" cy="54" r="28" fill="#FFD166" />
               <path fill="#35328A" d="M60 190L200 34l140 156z" />
@@ -260,10 +264,10 @@
               <path fill="#FF5FA2" d="M232 112h50v14h-50zM300 142h64v14h-64z" />
             </svg>
             <div>
-              <small style="color: var(--cyan)">PROYEK 04 · GAME ROBLOX</small>
+              <small>PROYEK 04 · GAME ROBLOX</small>
               <h3>Mount Aren</h3>
               <p>Game bergenre obstacle yang dibuat untuk platform Roblox.</p>
-              <button data-open="4" style="color: #fff; background: #5a3fd6">
+              <button data-open="4" class="game-cta">
                 Lihat detail
               </button>
             </div>
@@ -422,7 +426,7 @@
                   class="btn"
                   href="mailto:armanhardiansyah19@gmail.com"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   >Kirim email</a
                 ></span
               >
@@ -442,7 +446,7 @@
                   class="btn"
                   href="https://wa.me/6289681204700"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   >Chat WA</a
                 ></span
               >
@@ -462,7 +466,7 @@
                   class="btn"
                   href="https://github.com/yuukadexx"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   >Buka profil</a
                 ></span
               >

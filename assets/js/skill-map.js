@@ -17,11 +17,10 @@ const items = [],
     edges = [],
     hubs = {};
 
-function make(tag, cls, html) {
+function make(tag, cls) {
     const e = document.createElement(tag);
     e.className = cls;
-    e.type = 'button';
-    e.innerHTML = html;
+    if (tag === 'button') e.type = 'button';
     box.append(e);
     return e
 }
@@ -40,7 +39,6 @@ const core = {
     y: 0
 };
 let angle = -Math.PI / 2 - weight(names[0]) / total * Math.PI;
-const LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 names.forEach(name => {
     const L = TREE[name],
         span = weight(name) / total * Math.PI * 2,
@@ -71,7 +69,11 @@ names.forEach(name => {
     const open = L.filter(n => n[5])
         .length,
         [hx, hy] = polar(300, mid);
-    const hub = make('button', 'hub', `${name}<small>${open}/${L.length} terbuka</small>`);
+    const hub = make('button', 'hub');
+    hub.append(document.createTextNode(name));
+    const hubCount = document.createElement('small');
+    hubCount.textContent = `${open}/${L.length} terbuka`;
+    hub.append(hubCount);
     hub.onclick = () => goBranch(name);
     const H = {
         el: hub,
@@ -87,7 +89,35 @@ names.forEach(name => {
     };
     edges.push([core, H, open > 0]);
     L.forEach((n, i) => {
-        const b = make('button', 'node ' + (n[5] ? 'learn' : 'lock'), `<span class="hex"><b><img src="${ICON[n[0]]}" alt="" draggable="false"></b></span>${n[5]?'':`<span class="badge">${LOCK}</span>`}<em>${n[0]}</em>`);
+        const b = make('button', 'node ' + (n[5] ? 'learn' : 'lock'));
+        const hex = document.createElement('span');
+        hex.className = 'hex';
+        const iconWrap = document.createElement('b');
+        const image = document.createElement('img');
+        image.src = ICON[n[0]];
+        image.alt = '';
+        image.draggable = false;
+        iconWrap.append(image);
+        hex.append(iconWrap);
+        b.append(hex);
+        if (!n[5]) {
+            const badge = document.createElement('span');
+            badge.className = 'badge';
+            const lock = document.createElementNS(NS, 'svg');
+            lock.setAttribute('viewBox', '0 0 24 24');
+            lock.setAttribute('fill', 'none');
+            lock.setAttribute('stroke', 'currentColor');
+            lock.setAttribute('stroke-width', '2.5');
+            lock.setAttribute('aria-hidden', 'true');
+            const lockPath = document.createElementNS(NS, 'path');
+            lockPath.setAttribute('d', 'M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4');
+            lock.append(lockPath);
+            badge.append(lock);
+            b.append(badge);
+        }
+        const label = document.createElement('em');
+        label.textContent = n[0];
+        b.append(label);
         b.setAttribute('aria-label', n[0] + (n[5] ? ', sudah dipelajari' : ', terkunci'));
         b.setAttribute('aria-pressed', false);
         const it = {
@@ -132,7 +162,16 @@ names.forEach(name => {
     L.forEach((n, i) => edges.push([n[4].length ? hubs[name].pts[n[4][0]] : H, hubs[name].pts[i], !!n[5]]));
     angle += span
 });
-const coreEl = make('button', 'core', '<i class="die"><span>AH<small>CORE</small></span></i>');
+const coreEl = make('button', 'core');
+const die = document.createElement('i');
+die.className = 'die';
+const coreLabel = document.createElement('span');
+coreLabel.append(document.createTextNode('AH'));
+const coreCaption = document.createElement('small');
+coreCaption.textContent = 'CORE';
+coreLabel.append(coreCaption);
+die.append(coreLabel);
+coreEl.append(die);
 coreEl.setAttribute('aria-label', 'Kembali ke pusat skill tree');
 coreEl.onclick = () => home();
 core.el = coreEl;
@@ -204,7 +243,19 @@ const prof = document.createElement('div');
 prof.id = 'prof';
 prof.setAttribute('role', 'tooltip');
 prof.hidden = true;
-prof.innerHTML = `<div class="kicker">PROFIL ARMAN</div><b>Arman Hardiansyah</b><p>Mahasiswa Sistem Informasi<br>Institut Pendidikan Indonesia</p><p class="stat">${Object.values(TREE).flat().filter(n=>n[5]).length} keahlian dipelajari · 4 proyek</p>`;
+const profileKicker = document.createElement('div');
+profileKicker.className = 'kicker';
+profileKicker.textContent = 'PROFIL ARMAN';
+const profileName = document.createElement('b');
+profileName.textContent = 'Arman Hardiansyah';
+const profileEducation = document.createElement('p');
+profileEducation.append(document.createTextNode('Mahasiswa Sistem Informasi'));
+profileEducation.append(document.createElement('br'));
+profileEducation.append(document.createTextNode('Institut Pendidikan Indonesia'));
+const profileStat = document.createElement('p');
+profileStat.className = 'stat';
+profileStat.textContent = `${Object.values(TREE).flat().filter(n => n[5]).length} keahlian dipelajari · 4 proyek`;
+prof.append(profileKicker, profileName, profileEducation, profileStat);
 document.body.append(prof);
 // hanya mouse: sentuhan dan keyboard tidak memunculkan profil
 coreEl.onpointerenter = e => {
@@ -233,4 +284,18 @@ items.forEach(it => {
 const shade = document.createElement('div');
 shade.className = 'shade';
 box.append(shade);
-box.insertAdjacentHTML('beforeend', '<div class="tools"><button type="button" id="zout" aria-label="Perkecil">−</button><button type="button" id="zin" aria-label="Perbesar">+</button><button type="button" id="zhome">Pusat</button></div>');
+const tools = document.createElement('div');
+tools.className = 'tools';
+[
+    ['zout', 'Perkecil', '−'],
+    ['zin', 'Perbesar', '+'],
+    ['zhome', 'Pusat', 'Pusat']
+].forEach(([id, label, text]) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.id = id;
+    if (id !== 'zhome') button.setAttribute('aria-label', label);
+    button.textContent = text;
+    tools.append(button);
+});
+box.append(tools);
