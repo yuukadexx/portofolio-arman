@@ -16,6 +16,19 @@ const total = names.reduce((a, k) => a + weight(k), 0),
 const items = [],
     edges = [],
     hubs = {};
+const iconObserver = 'IntersectionObserver' in window
+    ? new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const image = entry.target;
+            image.src = image.dataset.src;
+            iconObserver.unobserve(image)
+        })
+    }, {
+        root: box,
+        rootMargin: '120px'
+    })
+    : null;
 
 function make(tag, cls) {
     const e = document.createElement(tag);
@@ -94,12 +107,18 @@ names.forEach(name => {
         hex.className = 'hex';
         const iconWrap = document.createElement('b');
         const image = document.createElement('img');
-        image.src = ICON[n[0]];
+        image.dataset.src = `${ICON[n[0]]}?v=${ASSET_VERSION}`;
         image.alt = '';
+        image.width = 34;
+        image.height = 34;
+        image.loading = 'lazy';
+        image.decoding = 'async';
         image.draggable = false;
         iconWrap.append(image);
         hex.append(iconWrap);
         b.append(hex);
+        if (iconObserver) iconObserver.observe(image);
+        else image.src = image.dataset.src;
         if (!n[5]) {
             const badge = document.createElement('span');
             badge.className = 'badge';

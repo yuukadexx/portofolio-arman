@@ -73,21 +73,12 @@ header .wrap {
   gap: 12px;
 }
 .brand {
-    display: inline-flex;
-    gap: 8px;
-    font: 700 21px var(--head);
-    color: var(--ink);
-    text-decoration: none;
-    display: flex;
-    gap: 10px;
-    align-items: center;
-}
-.brand i {
-  font-style: normal;
-  background: var(--gold);
-  color: var(--bg);
-  padding: 7px 9px;
-  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font: 700 21px var(--head);
+  color: var(--ink);
+  text-decoration: none;
 }
 .brand img {
   display: block;
@@ -180,13 +171,6 @@ h1 {
   transform: translateY(-3px);
   filter: brightness(1.12);
 }
-.hero-art {
-  width: 100%;
-  height: auto;
-  max-width: 540px;
-  justify-self: center;
-  display: block;
-}
 section.block {
   padding-block: 72px 8px;
 }
@@ -232,24 +216,6 @@ dt {
 }
 dd {
   margin: 0;
-}
-.skill {
-  border: 0;
-  background: none;
-  color: var(--ink);
-  font: 700 16px "Nunito Sans", sans-serif;
-  border-bottom: 1px solid var(--violet);
-  width: 100%;
-  text-align: left;
-  padding: 12px 0;
-  cursor: pointer;
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-}
-.skill span {
-  color: var(--cyan);
-  white-space: nowrap;
 }
 .filters {
   display: flex;
@@ -468,11 +434,6 @@ dialog h3 {
   }
   h1 {
     font-size: clamp(40px, 12.4vw, 76px);
-  }
-  .hero-art {
-    order: -1;
-    max-width: 240px;
-    margin-top: 0;
   }
   .intro p {
     font-size: 16px;

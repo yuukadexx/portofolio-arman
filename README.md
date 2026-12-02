@@ -8,5 +8,8 @@ This website and its original source code may not be sold, resold, or used for c
 ### Tentang
 Website portofolio pribadi ini dibuat menggunakan HTML, CSS, dan JavaScript. Website ini menampilkan profil, proyek, keterampilan, dan informasi kontak penulis dalam bentuk situs statis yang interaktif.
 
+### Cache aset
+Resource lokal menggunakan query versi `v` untuk cache-busting. Saat memperbarui aset, naikkan versi yang sama pada referensi resource di `index.html` dan `ASSET_VERSION` di `assets/data/icons.js`.
+
 ### Ketentuan Komersial
 Website ini dan kode sumber asli yang menyertainya tidak boleh dijual, dijual kembali, atau digunakan untuk tujuan komersial tanpa izin tertulis terlebih dahulu dari penulis. Aset pihak ketiga tetap mengikuti lisensi masing-masing.

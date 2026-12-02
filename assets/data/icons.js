@@ -1,4 +1,5 @@
 // Lokasi ikon tiap skill
+const ASSET_VERSION = '2026-12-02.1';
 const ICON={
  "HTML": "assets/icons/skills/html.svg",
  "CSS": "assets/icons/skills/css.svg",

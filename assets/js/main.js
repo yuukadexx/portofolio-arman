@@ -58,20 +58,30 @@ all('[data-copy]').forEach(b => b.onclick = () => {
     };
     navigator.clipboard ? navigator.clipboard.writeText(t).then(() => done('Tersalin ✓'), fallback) : fallback()
 });
-const links = [...all('nav a')];
-addEventListener('scroll', () => {
+const links = [...all('nav a')],
+    sections = links.map(a => $(a.hash));
+let navFrame = 0,
+    activeSection = '';
+
+function updateActiveNav() {
+    navFrame = 0;
     let id = 'lobby';
-    links.forEach(a => {
-        const s = $(a.hash);
-        if (s.getBoundingClientRect().top < innerHeight * .4) id = s.id
+    sections.forEach(section => {
+        if (section.getBoundingClientRect().top < innerHeight * .4) id = section.id
     });
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) id = 'kontak';
+    if (id === activeSection) return;
+    activeSection = id;
     links.forEach(a => {
         const active = a.hash === '#' + id;
         a.classList.toggle('on', active);
         if (active) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current')
     })
+}
+
+addEventListener('scroll', () => {
+    if (!navFrame) navFrame = requestAnimationFrame(updateActiveNav)
 }, {
     passive: true
 });
